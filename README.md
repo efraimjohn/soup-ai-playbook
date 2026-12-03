@@ -6,6 +6,7 @@ Source of truth for how Soup works with AI assistants.
 - `grok-prompt.md`: prompt for Grok to build its own version
 - `skills/`: Soup's custom Claude skills (one folder each)
 - `CHANGELOG.md`: every amendment and why
+- `CLAUDE.md`: instructions for Claude when working in this repo (constitution + skills workflow)
 
 ## Rule
 Edit here first, commit, then copy to Claude or Grok. Never edit only in an app.
